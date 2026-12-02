@@ -9,7 +9,7 @@
     "@rn-booking/shared": "*",
     "@supabase/supabase-js": "^2.119.2",
     "@tanstack/react-query": "^5.108.2",
-    "ai": "^7.0.166",
+    "ai": "^7.0.184",
     "expo": "~57.0.26",
     "expo-constants": "~57.0.20",
     "expo-font": "~57.0.4",
