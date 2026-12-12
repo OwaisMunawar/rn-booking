@@ -9,7 +9,8 @@ type IconName = ComponentProps<typeof Ionicons>['name'];
 
 function icon(name: IconName) {
   return function TabBarIcon({ color, size }: { color: ColorValue; size: number }) {
-    return <Ionicons name={name} color={color} size={size} />;
+    // The tint passed here is always one of the theme's hex strings.
+    return <Ionicons name={name} color={color as string} size={size} />;
   };
 }
 
