@@ -31,7 +31,7 @@ export const ACTIVE_BOOKING_STATUSES: readonly BookingStatus[] = ['pending', 'co
 
 export const timeZoneSchema = z
   .string()
-  .refine(isValidTimeZone, { message: 'Unknown IANA timezone' });
+  .refine(isValidTimeZone, { error: 'Unknown IANA timezone' });
 
 export const timeOfDaySchema = z
   .string()
@@ -106,7 +106,7 @@ export const availabilityRuleInputSchema = z
     endTime: timeOfDaySchema,
   })
   .refine((rule) => parseTime(rule.endTime) > parseTime(rule.startTime), {
-    message: 'End time must be after start time',
+    error: 'End time must be after start time',
     path: ['endTime'],
   });
 export type AvailabilityRuleInput = z.infer<typeof availabilityRuleInputSchema>;

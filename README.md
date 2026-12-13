@@ -4,7 +4,7 @@ An on-demand services booking product: an Expo app for customers, a Next.js admi
 
 [![CI](https://github.com/OwaisMunawar/rn-booking/actions/workflows/ci.yml/badge.svg)](https://github.com/OwaisMunawar/rn-booking/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Expo SDK 57](https://img.shields.io/badge/Expo-SDK%2057-000020.svg?logo=expo)](https://docs.expo.dev/versions/v57.0.0/)
+[![Expo SDK 58](https://img.shields.io/badge/Expo-SDK%2058-000020.svg?logo=expo)](https://docs.expo.dev/versions/v58.0.0/)
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-black.svg?logo=next.js)](https://nextjs.org)
 
 <p>
@@ -30,7 +30,7 @@ Booking apps look simple until two customers tap the same 2:30 slot, a provider'
 
 ## Features
 
-### Mobile (Expo SDK 57, Expo Router)
+### Mobile (Expo SDK 58, Expo Router)
 
 - Browse and search providers by category, nearest first, with prices and ratings
 - Provider detail with services, duration and price
@@ -106,7 +106,7 @@ supabase/     migrations, seed.sql, local config
 
 | Area    | Choice                                                                            |
 | ------- | --------------------------------------------------------------------------------- |
-| Mobile  | Expo SDK 57, React Native 0.86, Expo Router (typed routes), TanStack Query        |
+| Mobile  | Expo SDK 58, React Native 0.88, Expo Router (typed routes), TanStack Query        |
 | AI      | Vercel AI SDK 7 (`generateText`, tool calling), AI Gateway, `MockLanguageModelV4` |
 | Admin   | Next.js 16 App Router, Server Actions, Tailwind CSS 4, `@supabase/ssr`            |
 | Backend | Supabase: Postgres 17, RLS, `btree_gist`, PL/pgSQL triggers and RPCs, Auth        |
